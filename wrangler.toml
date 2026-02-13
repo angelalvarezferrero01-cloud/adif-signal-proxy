@@ -1,0 +1,10 @@
+name = "adif-signalr-proxy"
+main = "src/index.js"
+compatibility_date = "2026-02-13"
+compatibility_flags = ["nodejs_compat"]
+
+[env.production]
+# Add your production environment variables here
+# For example:
+# DATABASE_URL = "your-database-url"
+# API_KEY = "your-api-key"
